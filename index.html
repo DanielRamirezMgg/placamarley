@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Marley - Las Mascotas de Jero</title>
+    <!-- Tailwind CSS para un diseño moderno y rápido -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fuentes de Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .btn-emergency {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(220, 38, 38, 0.3);
+        }
+        .btn-emergency:active {
+            transform: scale(0.95);
+        }
+        .status-badge {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.6; }
+            100% { opacity: 1; }
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-12">
+
+    <!-- Encabezado / Foto -->
+    <div class="relative h-80 w-full overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&q=80&w=800" 
+             alt="Foto de Marley" 
+             class="w-full h-full object-cover">
+        <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-black/70 to-transparent"></div>
+        <div class="absolute bottom-4 left-6 text-white">
+            <h1 class="text-4xl font-bold">Marley</h1>
+            <p class="text-lg opacity-90"><i class="fa-solid fa-location-dot mr-2"></i>Muzú, Bogotá</p>
+        </div>
+    </div>
+
+    <!-- Contenido Principal -->
+    <div class="max-w-md mx-auto -mt-6 relative px-4">
+        
+        <!-- Alerta de Emergencia -->
+        <div class="bg-red-600 text-white p-4 rounded-2xl shadow-xl mb-6 flex items-center justify-between status-badge">
+            <div class="flex items-center">
+                <i class="fa-solid fa-triangle-exclamation text-2xl mr-3"></i>
+                <div>
+                    <p class="font-bold text-lg">¡ESTOY PERDIDO!</p>
+                    <p class="text-xs">Por favor, contacta a mi dueño de inmediato.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botones de Acción Rápida -->
+        <div class="grid grid-cols-1 gap-4 mb-8">
+            <a href="tel:+573123334444" class="btn-emergency bg-green-600 text-white text-center py-4 rounded-2xl text-xl font-bold flex items-center justify-center">
+                <i class="fa-solid fa-phone-flip mr-3"></i> LLAMAR A MI DUEÑO
+            </a>
+            <a href="https://wa.me/573123334444?text=Hola,%20encontré%20a%20Marley" class="bg-white text-green-600 border-2 border-green-600 text-center py-4 rounded-2xl text-xl font-bold flex items-center justify-center">
+                <i class="fa-brands fa-whatsapp mr-3 text-2xl"></i> ENVIAR WHATSAPP
+            </a>
+        </div>
+
+        <!-- Ficha Médica y Datos -->
+        <div class="glass-card rounded-3xl p-6 shadow-sm mb-6">
+            <h2 class="text-xl font-bold text-gray-800 mb-4 flex items-center">
+                <i class="fa-solid fa-file-medical text-red-500 mr-2"></i> Información Médica
+            </h2>
+            <div class="space-y-4">
+                <div class="flex items-start">
+                    <div class="bg-red-50 p-2 rounded-lg mr-4">
+                        <i class="fa-solid fa-hand-dots text-red-500"></i>
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-500 font-medium uppercase">Alergias</p>
+                        <p class="text-gray-800">Alérgico al pollo y picaduras de abejas.</p>
+                    </div>
+                </div>
+                <div class="flex items-start">
+                    <div class="bg-blue-50 p-2 rounded-lg mr-4">
+                        <i class="fa-solid fa-pills text-blue-500"></i>
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-500 font-medium uppercase">Medicamentos</p>
+                        <p class="text-gray-800">Requiere dosis de fenobarbital cada 12 horas.</p>
+                    </div>
+                </div>
+                <div class="flex items-start">
+                    <div class="bg-amber-50 p-2 rounded-lg mr-4">
+                        <i class="fa-solid fa-bone text-amber-500"></i>
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-500 font-medium uppercase">Alimentación</p>
+                        <p class="text-gray-800">Solo puede comer alimento hipoalergénico.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Datos del Dueño -->
+        <div class="glass-card rounded-3xl p-6 shadow-sm mb-6">
+            <h2 class="text-xl font-bold text-gray-800 mb-4 flex items-center">
+                <i class="fa-solid fa-user-shield text-gray-500 mr-2"></i> Mi Familia
+            </h2>
+            <div class="space-y-2">
+                <p class="text-gray-700"><strong>Nombre:</strong> Jerónimo B.</p>
+                <p class="text-gray-700"><strong>Zona:</strong> Cerca al Parque Muzú, Bogotá.</p>
+                <p class="text-gray-700 italic text-sm mt-4">"Marley es muy amigable, le encantan las pelotas de tenis pero no le gusta que le toquen las orejas."</p>
+            </div>
+        </div>
+
+        <!-- Footer Logo -->
+        <div class="text-center mt-10">
+            <p class="text-gray-400 text-sm mb-1">Protegido por</p>
+            <div class="flex items-center justify-center space-x-2">
+                <span class="font-bold text-gray-600">Las Mascotas de</span>
+                <span class="bg-green-600 text-white px-2 py-1 rounded-lg font-bold">Jero</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Script para simular escaneo (opcional) -->
+    <script>
+        console.log("Perfil de mascota cargado correctamente.");
+    </script>
+</body>
+</html>
